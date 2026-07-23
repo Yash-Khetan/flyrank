@@ -58,7 +58,7 @@ Keep-Alive: timeout=5
 You can view and test the API visually via Swagger UI by navigating to:
 **http://localhost:3000/docs**
 
-> **Note:** Include a screenshot of your Swagger UI here (e.g., `![Swagger UI](screenshot.png)`).
+>![Swagger UI](image.png)
 
 ## AI vs Me (Optional Rematch)
 If you do the Stage 7 bonus, you can document the differences between this hand-built version and the AI-generated version here!
